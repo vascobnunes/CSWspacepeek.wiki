@@ -1,1 +1,1 @@
-http://www.seeedstudio.com/wiki/Main_Page
+Wiki dos periféricos que queremos ligar ao linkitone http://www.seeedstudio.com/wiki/Main_Page
